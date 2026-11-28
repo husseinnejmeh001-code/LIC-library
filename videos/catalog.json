@@ -7,6 +7,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 482,
+   "vertical": false,
    "sourceFile": "01 - The Lion and the Mouse.mp4"
   },
   {
@@ -16,6 +17,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 625,
+   "vertical": false,
    "sourceFile": "02 - The Hare and the Tortoise.mp4"
   },
   {
@@ -25,6 +27,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 778,
+   "vertical": false,
    "sourceFile": "03 - The Goose That Laid the Golden Eggs.mp4"
   },
   {
@@ -34,6 +37,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 552,
+   "vertical": false,
    "sourceFile": "04 - The Fox and the Stork.mp4"
   },
   {
@@ -43,6 +47,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 518,
+   "vertical": false,
    "sourceFile": "05 - The Boy Who Cried Wolf.mp4"
   },
   {
@@ -52,6 +57,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 513,
+   "vertical": false,
    "sourceFile": "06 - The North Wind and the Sun.mp4"
   },
   {
@@ -61,6 +67,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 582,
+   "vertical": false,
    "sourceFile": "07 - The Salt Merchant and His Donkey.mp4"
   },
   {
@@ -70,6 +77,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 640,
+   "vertical": false,
    "sourceFile": "08 - The Ant and the Grasshopper.mp4"
   },
   {
@@ -79,6 +87,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 505,
+   "vertical": false,
    "sourceFile": "09 - The City Mouse and the Country Mouse.mp4"
   },
   {
@@ -88,6 +97,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 870,
+   "vertical": false,
    "sourceFile": "10 - The Ugly Duckling.mp4"
   },
   {
@@ -97,6 +107,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 1176,
+   "vertical": false,
    "sourceFile": "11 - The Gingerbread Man.mp4"
   },
   {
@@ -106,6 +117,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 1135,
+   "vertical": false,
    "sourceFile": "12 - The Three Little Pigs.mp4"
   },
   {
@@ -115,6 +127,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 1206,
+   "vertical": false,
    "sourceFile": "13 - Goldilocks and the Three Bears.mp4"
   },
   {
@@ -124,6 +137,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 512,
+   "vertical": false,
    "sourceFile": "14 - Rudolf the Red-Nosed Reindeer.mp4"
   },
   {
@@ -133,6 +147,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 1002,
+   "vertical": false,
    "sourceFile": "15 - The Bremen Town Musicians.mp4"
   },
   {
@@ -142,6 +157,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 964,
+   "vertical": false,
    "sourceFile": "16 - The Three Billy Goats Gruff.mp4"
   },
   {
@@ -151,6 +167,7 @@
    "language": "en",
    "youtubeId": "pi9x4LXJ-lg",
    "durationSec": 90,
+   "vertical": true,
    "sourceFile": "Elephant Ways #Uff5c A Story About Quiet Strength [pi9x4LXJ-lg].mp4"
   },
   {
@@ -160,6 +177,7 @@
    "language": "en",
    "youtubeId": "sg3GPW6G4yo",
    "durationSec": 128,
+   "vertical": true,
    "sourceFile": "Forest Home  #Uff5c  A Story About Belonging [sg3GPW6G4yo].mp4"
   },
   {
@@ -169,6 +187,7 @@
    "language": "en",
    "youtubeId": "0ItPF_rP_Pw",
    "durationSec": 96,
+   "vertical": true,
    "sourceFile": "Many Paws, One Family [0ItPF_rP_Pw].mp4"
   },
   {
@@ -178,6 +197,7 @@
    "language": "en",
    "youtubeId": "azc28dkNkGI",
    "durationSec": 63,
+   "vertical": true,
    "sourceFile": "Moon Swan #Uff5c A Bedtime Story for Children [azc28dkNkGI].mp4"
   },
   {
@@ -187,6 +207,7 @@
    "language": "en",
    "youtubeId": "kp2eORMRVUk",
    "durationSec": 56,
+   "vertical": true,
    "sourceFile": "Morning Rooster #Uff5c A Morning Story for Children [kp2eORMRVUk].mp4"
   },
   {
@@ -196,6 +217,7 @@
    "language": "en",
    "youtubeId": "xXKek6TOS4I",
    "durationSec": 70,
+   "vertical": true,
    "sourceFile": "Wash and Learn [xXKek6TOS4I].mp4"
   },
   {
@@ -205,6 +227,7 @@
    "language": "en",
    "youtubeId": "jaEk8C4eQV8",
    "durationSec": 211,
+   "vertical": false,
    "sourceFile": "Growing Dreams #Uff5c Animated Fables About Childhood Dreams Becoming Reality [jaEk8C4eQV8].mp4"
   },
   {
@@ -214,6 +237,7 @@
    "language": "en",
    "youtubeId": "RQHpyF5rY8w",
    "durationSec": 66,
+   "vertical": true,
    "sourceFile": "Hill Hoppers [RQHpyF5rY8w].mp4"
   },
   {
@@ -223,6 +247,7 @@
    "language": "en",
    "youtubeId": "CqV7vrur6zk",
    "durationSec": 72,
+   "vertical": true,
    "sourceFile": "Little Conductor [CqV7vrur6zk].mp4"
   },
   {
@@ -232,6 +257,7 @@
    "language": "en",
    "youtubeId": "UB-ttcNBt9k",
    "durationSec": 67,
+   "vertical": true,
    "sourceFile": "Little Doctor #Uff5c A Pretend Play Story [UB-ttcNBt9k].mp4"
   },
   {
@@ -241,6 +267,7 @@
    "language": "en",
    "youtubeId": "p9vZRDeq50o",
    "durationSec": 69,
+   "vertical": true,
    "sourceFile": "Little Lion #L01f981 Bedtime Story for Kids [p9vZRDeq50o].mp4"
   },
   {
@@ -250,6 +277,7 @@
    "language": "en",
    "youtubeId": "yXPvmPcQF-I",
    "durationSec": 116,
+   "vertical": true,
    "sourceFile": "Puppy #L01f436 #Uff5c First Friend [yXPvmPcQF-I].mp4"
   },
   {
@@ -259,6 +287,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 102,
+   "vertical": false,
    "sourceFile": "Animated story about good manners -- Educational resources for Parents and Teachers (1) [magic-tree-animated-story-narrated-british-english-1].mp4"
   },
   {
@@ -268,6 +297,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 95,
+   "vertical": false,
    "sourceFile": "Animated story about the delicacy and forgiveness -- Educational resources for Parents and Teachers (1) [grumpy-tree-animated-story-narrated-british-english-1].mp4"
   },
   {
@@ -277,6 +307,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 122,
+   "vertical": false,
    "sourceFile": "Animated story about the envy of the qualities of the other -- Educational resources for Parents and Teachers (1) [singing-hippo-animated-story-narrated-british-english-1].mp4"
   },
   {
@@ -286,6 +317,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 127,
+   "vertical": false,
    "sourceFile": "Animated story to tidy the room and toys -- Educational resources for Parents and Teachers (1) [tidy-toys-animated-story-narrated-british-english-1].mp4"
   },
   {
@@ -295,6 +327,7 @@
    "language": "en",
    "youtubeId": "4CVNtXlFtts",
    "durationSec": 65,
+   "vertical": true,
    "sourceFile": "Cranes [4CVNtXlFtts].mp4"
   },
   {
@@ -304,6 +337,7 @@
    "language": "en",
    "youtubeId": "KMZUVtxJ7-M",
    "durationSec": 99,
+   "vertical": true,
    "sourceFile": "Little Architect [KMZUVtxJ7-M].mp4"
   },
   {
@@ -313,6 +347,7 @@
    "language": "en",
    "youtubeId": "IFTY_cBm1Yo",
    "durationSec": 173,
+   "vertical": true,
    "sourceFile": "Story About Change #Uff5c A Tree#U2019s Seasons [IFTY_cBm1Yo].mp4"
   },
   {
@@ -322,6 +357,7 @@
    "language": "en",
    "youtubeId": "202chxwV3Og",
    "durationSec": 79,
+   "vertical": false,
    "sourceFile": "The Voice Within #Uff5c Animated Fable About the Voice Beneath the Waves [202chxwV3Og].mp4"
   },
   {
@@ -331,6 +367,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 153,
+   "vertical": false,
    "sourceFile": "Animated story about fear and monsters -- Educational resources for Parents and Teachers (1) [monster-wardrobe-animated-story-narrated-british-english-1].mp4"
   },
   {
@@ -340,6 +377,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 118,
+   "vertical": false,
    "sourceFile": "Animated story about hospitality and generosity -- Educational resources for Parents and Teachers (1) [full-warren-animated-story-narrated-british-english-1].mp4"
   },
   {
@@ -349,6 +387,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 207,
+   "vertical": false,
    "sourceFile": "Animated story about nice witches -- Educational resources for Parents and Teachers (1) [sweet-witch-animated-story-narrated-british-english-1].mp4"
   },
   {
@@ -358,6 +397,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 239,
+   "vertical": false,
    "sourceFile": "Animated story of timidity and gratitude -- Educational resources for Parents and Teachers (1) [octopus-trouble-animated-story-narrated-british-english-1].mp4"
   },
   {
@@ -367,6 +407,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 209,
+   "vertical": false,
    "sourceFile": "Animated story to learn not to think badly of the people around us -- Educational resources for Parents and Teachers (1) [bad-neighbours-animated-story-narrated-british-english-1].mp4"
   },
   {
@@ -376,6 +417,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 248,
+   "vertical": false,
    "sourceFile": "Animated story to show that skills are better than strength -- Educational resources for Parents and Teachers (1) [edward-and-dragon-animated-story-narrated-british-english-1].mp4"
   },
   {
@@ -385,6 +427,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 176,
+   "vertical": false,
    "sourceFile": "Animated story about envy -- Educational resources for Parents and Teachers (1) [hair-thief-animated-story-narrated-british-english-1].mp4"
   },
   {
@@ -394,6 +437,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 158,
+   "vertical": false,
    "sourceFile": "Animated story about self-control -- Educational resources for Parents and Teachers (1) [trouble-science-class-animated-story-narrated-british-english-1].mp4"
   },
   {
@@ -403,6 +447,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 102,
+   "vertical": false,
    "sourceFile": "Animated story about the importance of not giving up -- Educational resources for Parents and Teachers (1) [cockerel-duck-and-mermaids-animated-story-narrated-british-english-1].mp4"
   },
   {
@@ -412,6 +457,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 295,
+   "vertical": false,
    "sourceFile": "Animated story about the importance of practice to acquire skills -- Educational resources for Parents and Teachers (1) [drawing-talked-animated-story-narrated-british-english-1].mp4"
   },
   {
@@ -421,6 +467,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 157,
+   "vertical": false,
    "sourceFile": "Animated story to learn that we can decide how we behave -- Educational resources for Parents and Teachers (1) [good-pirate-animated-story-narrated-british-english-1].mp4"
   },
   {
@@ -430,6 +477,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 165,
+   "vertical": false,
    "sourceFile": "Animated story about adaptation -- Educational resources for Parents and Teachers (1) [last-dinosaurs-animated-story-narrated-british-english-1].mp4"
   },
   {
@@ -439,6 +487,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 206,
+   "vertical": false,
    "sourceFile": "Animated story about collaboration -- Educational resources for Parents and Teachers (1) [fleabags-animated-story-narrated-british-english-1].mp4"
   },
   {
@@ -448,6 +497,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 161,
+   "vertical": false,
    "sourceFile": "Animated story about making others to smile -- Educational resources for Parents and Teachers (1) [chocolate-tears-animated-story-narrated-british-english-1].mp4"
   },
   {
@@ -457,6 +507,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 139,
+   "vertical": false,
    "sourceFile": "Animated story about perseverance and persistence -- Educational resources for Parents and Teachers (1) [photgraphic-elephant-animated-story-narrated-british-english-1].mp4"
   },
   {
@@ -466,6 +517,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 186,
+   "vertical": false,
    "sourceFile": "Animated story on tidiness -- Educational resources for Parents and Teachers (1) [incompetent-genie-animated-story-narrated-british-english-1].mp4"
   },
   {
@@ -475,6 +527,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 244,
+   "vertical": false,
    "sourceFile": "Animated story to explain the justice of Santa's presents -- Educational resources for Parents and Teachers (1) [pleaseometer-animated-story-narrated-british-english-1].mp4"
   },
   {
@@ -484,6 +537,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 165,
+   "vertical": false,
    "sourceFile": "Animated story about sacrifice -- Educational resources for Parents and Teachers (1) [batbird-animated-story-narrated-british-english-1].mp4"
   },
   {
@@ -493,6 +547,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 159,
+   "vertical": false,
    "sourceFile": "Animated story about stereotypes and prejudice -- Educational resources for Parents and Teachers (1) [stepmother-animated-story-narrated-british-english-1].mp4"
   },
   {
@@ -502,6 +557,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 371,
+   "vertical": false,
    "sourceFile": "Animated story about the first Christmas -- Educational resources for Parents and Teachers (1) [bula-traveller-animated-story-narrated-british-english-1].mp4"
   },
   {
@@ -511,6 +567,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 161,
+   "vertical": false,
    "sourceFile": "Animated story for sick children about friendship -- Educational resources for Parents and Teachers (1) [looking-out-window-animated-story-narrated-british-english-1].mp4"
   },
   {
@@ -520,6 +577,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 180,
+   "vertical": false,
    "sourceFile": "Animated story of monsters on the initiative and self-esteem -- Educational resources for Parents and Teachers (1) [waking-nightmare-animated-story-narrated-british-english-1].mp4"
   },
   {
@@ -529,6 +587,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 224,
+   "vertical": false,
    "sourceFile": "Animated story to avoid jokes about kids wearing glasses -- Educational resources for Parents and Teachers (1) [outing-animated-story-narrated-british-english-1].mp4"
   },
   {
@@ -538,6 +597,7 @@
    "language": "en",
    "youtubeId": null,
    "durationSec": 203,
+   "vertical": false,
    "sourceFile": "Animated story about materialism and fashion -- Educational resources for Parents and Teachers (1) [booboo-monkeys-animated-story-narrated-british-english-1].mp4"
   },
   {
@@ -547,6 +607,7 @@
    "language": "en",
    "youtubeId": "FePhxOd4Hkk",
    "durationSec": 117,
+   "vertical": true,
    "sourceFile": "Dinosaur Dream #Uff5c  Dinosaur Story for Kids [FePhxOd4Hkk].mp4"
   },
   {
@@ -556,6 +617,7 @@
    "language": "en",
    "youtubeId": "rZ4OCmhnoT4",
    "durationSec": 56,
+   "vertical": true,
    "sourceFile": "Story About Courage #Uff5c The First Rider [rZ4OCmhnoT4].mp4"
   },
   {
@@ -565,6 +627,7 @@
    "language": "en",
    "youtubeId": "1fTH0L6Jf3Y",
    "durationSec": 508,
+   "vertical": false,
    "sourceFile": "The Deer Call #Uff5c Animated Fable About Courage and Finding Your Voice [1fTH0L6Jf3Y].mp4"
   }
  ]
