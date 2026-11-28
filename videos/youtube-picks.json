@@ -86,7 +86,9 @@
    "title": "The Monkey and the Crocodile (3D)",
    "channel": "KidsOne",
    "youtubeId": "fcG6mm-4Y_A",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y009.json",
+   "durationSec": 264
   },
   {
    "id": "y010",
@@ -94,7 +96,9 @@
    "title": "The Blue Jackal",
    "channel": "MocomiKids",
    "youtubeId": "E0sXvS7YYNs",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y010.json",
+   "durationSec": 142
   },
   {
    "id": "y011",
@@ -102,7 +106,9 @@
    "title": "Desert Life – The Kind Camel (3D)",
    "channel": "Fun English Kids",
    "youtubeId": "0kTNy_WwMg4",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y011.json",
+   "durationSec": 119
   },
   {
    "id": "y012",
@@ -110,7 +116,9 @@
    "title": "The Serpent and the Eagle",
    "channel": "Super Kids",
    "youtubeId": "IP-eWZlax2k",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y012.json",
+   "durationSec": 94
   },
   {
    "id": "y013",
@@ -118,7 +126,9 @@
    "title": "The Lion and the Mouse – A Classic Aesop's Fable",
    "channel": "Mythical Journeys",
    "youtubeId": "-5CU-QlqhwM",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y013.json",
+   "durationSec": 192
   },
   {
    "id": "y014",
@@ -126,7 +136,9 @@
    "title": "The Ant and the Grasshopper",
    "channel": "Mommy & Sam Storytime Anytime",
    "youtubeId": "udbj8lxwmUo",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y014.json",
+   "durationSec": 145
   },
   {
    "id": "y015",
@@ -134,7 +146,9 @@
    "title": "The Fox and the Grapes",
    "channel": "Academy of Learning English",
    "youtubeId": "FTBJOBZZ9ZM",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y015.json",
+   "durationSec": 60
   },
   {
    "id": "y016",
@@ -142,7 +156,9 @@
    "title": "The Magic of One Kind Act",
    "channel": "Inspiration One Studio",
    "youtubeId": "_cXrn43Da-k",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y016.json",
+   "durationSec": 132
   },
   {
    "id": "y017",
@@ -150,7 +166,9 @@
    "title": "Truth – honesty (3D)",
    "channel": "Fun English Kids",
    "youtubeId": "z9gdEOjxSEQ",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y017.json",
+   "durationSec": 202
   },
   {
    "id": "y018",
@@ -158,7 +176,9 @@
    "title": "Honest Sam's Reward",
    "channel": "Story with Saran",
    "youtubeId": "teEVOs34hjA",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y018.json",
+   "durationSec": 355
   },
   {
    "id": "y019",
@@ -166,7 +186,9 @@
    "title": "Panchatantra: The Story of the Blue Jackal",
    "channel": "Fableroot Tales",
    "youtubeId": "4AEVr-XpSVU",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y019.json",
+   "durationSec": 294
   },
   {
    "id": "y020",
@@ -174,7 +196,9 @@
    "title": "The Tale of the Wise Monkey (Panchatantra)",
    "channel": "Chitrakatha",
    "youtubeId": "fCK1n10HXkM",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y020.json",
+   "durationSec": 129
   },
   {
    "id": "y021",
@@ -182,7 +206,9 @@
    "title": "The Monkey and the Crocodile",
    "channel": "FirstCry Parenting",
    "youtubeId": "gzYFUOl9lfs",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y021.json",
+   "durationSec": 124
   },
   {
    "id": "y022",
@@ -190,7 +216,9 @@
    "title": "Courage – A Short Animated Story (story by Ela Gandhi)",
    "channel": "MettaCenter",
    "youtubeId": "SZQGrcpJJ8A",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y022.json",
+   "durationSec": 358
   },
   {
    "id": "y023",
@@ -198,7 +226,9 @@
    "title": "Not Every A+ Is Written on Paper (for teenagers)",
    "channel": "maritha koo",
    "youtubeId": "rzyVk-j9ql4",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y023.json",
+   "durationSec": 251
   },
   {
    "id": "y024",
@@ -267,7 +297,8 @@
    "channel": "The Fable Cottage",
    "youtubeId": "3G7RQxk396A",
    "language": "en",
-   "durationSec": 231
+   "durationSec": 231,
+   "transcriptFile": "y030.json"
   },
   {
    "id": "y031",
@@ -276,7 +307,8 @@
    "channel": "The Fable Cottage",
    "youtubeId": "9Q2t6o5TlwI",
    "language": "en",
-   "durationSec": 242
+   "durationSec": 242,
+   "transcriptFile": "y031.json"
   },
   {
    "id": "y032",
@@ -285,7 +317,8 @@
    "channel": "The Fable Cottage",
    "youtubeId": "EVsWDNUQFe0",
    "language": "en",
-   "durationSec": 318
+   "durationSec": 318,
+   "transcriptFile": "y032.json"
   },
   {
    "id": "y033",
@@ -294,7 +327,8 @@
    "channel": "The Fable Cottage",
    "youtubeId": "g_gE_Pi_64Y",
    "language": "en",
-   "durationSec": 319
+   "durationSec": 319,
+   "transcriptFile": "y033.json"
   },
   {
    "id": "y034",
@@ -303,7 +337,8 @@
    "channel": "The Fable Cottage",
    "youtubeId": "VjTJvwgJnGc",
    "language": "en",
-   "durationSec": 348
+   "durationSec": 348,
+   "transcriptFile": "y034.json"
   },
   {
    "id": "y035",
@@ -312,7 +347,8 @@
    "channel": "The Fable Cottage",
    "youtubeId": "ZC38jekCaB8",
    "language": "en",
-   "durationSec": 515
+   "durationSec": 515,
+   "transcriptFile": "y035.json"
   },
   {
    "id": "y036",
@@ -321,7 +357,8 @@
    "channel": "The Fable Cottage",
    "youtubeId": "ki_DGMh2r0c",
    "language": "en",
-   "durationSec": 606
+   "durationSec": 606,
+   "transcriptFile": "y036.json"
   },
   {
    "id": "y037",
@@ -330,7 +367,8 @@
    "channel": "The Fable Cottage",
    "youtubeId": "wtMUy_3NGl4",
    "language": "en",
-   "durationSec": 759
+   "durationSec": 759,
+   "transcriptFile": "y037.json"
   },
   {
    "id": "y038",
@@ -339,7 +377,8 @@
    "channel": "The Fable Cottage",
    "youtubeId": "9a9qNLUpkV8",
    "language": "en",
-   "durationSec": 774
+   "durationSec": 774,
+   "transcriptFile": "y038.json"
   },
   {
    "id": "y039",
@@ -348,7 +387,8 @@
    "channel": "The Fable Cottage",
    "youtubeId": "e6MAfKu5j3M",
    "language": "en",
-   "durationSec": 867
+   "durationSec": 867,
+   "transcriptFile": "y039.json"
   },
   {
    "id": "y040",
@@ -357,7 +397,8 @@
    "channel": "The Fable Cottage",
    "youtubeId": "ijFXff4xTsY",
    "language": "en",
-   "durationSec": 1362
+   "durationSec": 1362,
+   "transcriptFile": "y040.json"
   },
   {
    "id": "y041",
@@ -445,7 +486,9 @@
    "title": "The Princess Who Never Smiled",
    "channel": "Twinkle Tales Time",
    "youtubeId": "bLEdwEIbgFw",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y049.json",
+   "durationSec": 280
   },
   {
    "id": "y050",
@@ -453,7 +496,9 @@
    "title": "Aladdin and the Magic Lamp",
    "channel": "Twinkle Tales Time",
    "youtubeId": "0ksNAw-efw8",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y050.json",
+   "durationSec": 411
   },
   {
    "id": "y051",
@@ -461,7 +506,9 @@
    "title": "The Honest Woodcutter",
    "channel": "Twinkle Tales Time",
    "youtubeId": "97Mgy4SFSKI",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y051.json",
+   "durationSec": 478
   },
   {
    "id": "y052",
@@ -469,7 +516,9 @@
    "title": "Snow White and the Seven Dwarfs",
    "channel": "Twinkle Tales Time",
    "youtubeId": "50flBGik2WM",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y052.json",
+   "durationSec": 269
   },
   {
    "id": "y053",
@@ -477,7 +526,9 @@
    "title": "The Lion and the Mouse (3D)",
    "channel": "Fairy Tales and Stories for Kids",
    "youtubeId": "54paxeyZt78",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y053.json",
+   "durationSec": 1351
   },
   {
    "id": "y054",
@@ -485,7 +536,9 @@
    "title": "Goldilocks, the 3 Little Pigs & The Jealous Neighbour",
    "channel": "Fairy Tales and Stories for Kids",
    "youtubeId": "DBNEgOl8-MM",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y054.json",
+   "durationSec": 1132
   },
   {
    "id": "y055",
@@ -493,7 +546,9 @@
    "title": "Gingerbread Man & The Little Match Girl",
    "channel": "Fairy Tales and Stories for Kids",
    "youtubeId": "JSw2qlZ4lx0",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y055.json",
+   "durationSec": 442
   },
   {
    "id": "y056",
@@ -501,7 +556,9 @@
    "title": "Sneaky Hyena, The Teachers' Day Camp & 3 Little Pigs in Camp",
    "channel": "Fairy Tales and Stories for Kids",
    "youtubeId": "pRAalfvUECI",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y056.json",
+   "durationSec": 1031
   },
   {
    "id": "y057",
@@ -509,7 +566,9 @@
    "title": "The Fisherman and His Wife & The Little Mermaid",
    "channel": "Fairy Tales and Stories for Kids",
    "youtubeId": "1wbSS-ba37s",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y057.json",
+   "durationSec": 1582
   },
   {
    "id": "y058",
@@ -517,7 +576,9 @@
    "title": "The 3 Dancing Princesses & The Rose Princess",
    "channel": "Fairy Tales and Stories for Kids",
    "youtubeId": "dxqWgcyZTNo",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y058.json",
+   "durationSec": 1017
   },
   {
    "id": "y059",
@@ -525,7 +586,9 @@
    "title": "Bad Wolf, The Intelligent Buffalo & 3 Little Pigs",
    "channel": "Fairy Tales and Stories for Kids",
    "youtubeId": "V9EvzHkJ5QE",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y059.json",
+   "durationSec": 36192
   },
   {
    "id": "y060",
@@ -533,7 +596,9 @@
    "title": "Pollyanna & The Jungle Book",
    "channel": "Fairy Tales and Stories for Kids",
    "youtubeId": "mDTFaDpzEcM",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y060.json",
+   "durationSec": 773
   },
   {
    "id": "y061",
@@ -541,7 +606,9 @@
    "title": "Bremen Town Musicians & The Lion and the Mouse",
    "channel": "Fairy Tales and Stories for Kids",
    "youtubeId": "FlMhmnrUGNA",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y061.json",
+   "durationSec": 929
   },
   {
    "id": "y062",
@@ -549,7 +616,9 @@
    "title": "The Goose Girl & Sleeping Beauty",
    "channel": "Fairy Tales and Stories for Kids",
    "youtubeId": "GnNoDH7dDfI",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y062.json",
+   "durationSec": 1257
   },
   {
    "id": "y063",
@@ -557,7 +626,9 @@
    "title": "Trick or Treat? & The Nutcracker",
    "channel": "Fairy Tales and Stories for Kids",
    "youtubeId": "I8YY0Ff6yYY",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y063.json",
+   "durationSec": 844
   },
   {
    "id": "y064",
@@ -565,7 +636,9 @@
    "title": "The Elves and the Shoemaker & The Happy Prince",
    "channel": "Fairy Tales and Stories for Kids",
    "youtubeId": "Xq7fE9udy_s",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y064.json",
+   "durationSec": 1139
   },
   {
    "id": "y065",
@@ -573,7 +646,9 @@
    "title": "Puss in Boots & The Lost Dragon",
    "channel": "Fairy Tales and Stories for Kids",
    "youtubeId": "HbDh9LU1tXM",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y065.json",
+   "durationSec": 1070
   },
   {
    "id": "y066",
@@ -581,7 +656,9 @@
    "title": "Cinderella & The Earth Princess",
    "channel": "Fairy Tales and Stories for Kids",
    "youtubeId": "yQ_J_MO1stc",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y066.json",
+   "durationSec": 4
   },
   {
    "id": "y067",
@@ -589,7 +666,9 @@
    "title": "قصص العجائب في القرآن ١ — الدرع المسروقة (الجزء ١)",
    "channel": "Cedars Art Production",
    "youtubeId": "wuKVKYW0Ois",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y067.json",
+   "durationSec": 998
   },
   {
    "id": "y068",
@@ -597,7 +676,9 @@
    "title": "قصص العجائب في القرآن ٢ — الدرع المسروقة (الجزء ٢)",
    "channel": "Cedars Art Production",
    "youtubeId": "z7TGl8msdrE",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y068.json",
+   "durationSec": 486
   },
   {
    "id": "y069",
@@ -605,7 +686,9 @@
    "title": "قصص العجائب في القرآن ٣ — الدرع المسروقة (الجزء ٣)",
    "channel": "Cedars Art Production",
    "youtubeId": "WoiB4_8JzBM",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y069.json",
+   "durationSec": 648
   },
   {
    "id": "y070",
@@ -613,7 +696,9 @@
    "title": "قصص العجائب في القرآن ٤ — الثلاثة الذين خُلِّفوا (الجزء ١)",
    "channel": "Cedars Art Production",
    "youtubeId": "0yRuh1MJs9w",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y070.json",
+   "durationSec": 871
   },
   {
    "id": "y071",
@@ -621,7 +706,9 @@
    "title": "قصص العجائب في القرآن ٥ — الثلاثة الذين خُلِّفوا (الجزء ٢)",
    "channel": "Cedars Art Production",
    "youtubeId": "9YalzTt74TQ",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y071.json",
+   "durationSec": 951
   },
   {
    "id": "y072",
@@ -629,7 +716,9 @@
    "title": "قصص العجائب في القرآن ٦ — الثلاثة الذين خُلِّفوا (الجزء ٣)",
    "channel": "Cedars Art Production",
    "youtubeId": "uhSnJE0s-co",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y072.json",
+   "durationSec": 526
   },
   {
    "id": "y073",
@@ -637,7 +726,9 @@
    "title": "قصص العجائب في القرآن ٧ — المبيت في الغار (الجزء ١)",
    "channel": "Cedars Art Production",
    "youtubeId": "EU4EIa89D0U",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y073.json",
+   "durationSec": 844
   },
   {
    "id": "y074",
@@ -645,7 +736,9 @@
    "title": "قصص العجائب في القرآن ٨ — المبيت في الغار (الجزء ٢)",
    "channel": "Cedars Art Production",
    "youtubeId": "DlmEJC2Pq-c",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y074.json",
+   "durationSec": 941
   },
   {
    "id": "y075",
@@ -653,7 +746,9 @@
    "title": "قصص العجائب في القرآن ٩ — المبيت في الغار (الجزء ٣)",
    "channel": "Cedars Art Production",
    "youtubeId": "kVdYM4xzpCo",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y075.json",
+   "durationSec": 36076
   },
   {
    "id": "y076",
@@ -661,7 +756,9 @@
    "title": "قصص العجائب في القرآن ١٠ — المبيت في الغار (الجزء ٤)",
    "channel": "Cedars Art Production",
    "youtubeId": "3--KpOCTSrw",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y076.json",
+   "durationSec": 822
   },
   {
    "id": "y077",
@@ -669,7 +766,9 @@
    "title": "قصص العجائب في القرآن ١١ — القرد العادل",
    "channel": "Cedars Art Production",
    "youtubeId": "Xrqhf30TMOU",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y077.json",
+   "durationSec": 602
   },
   {
    "id": "y078",
@@ -677,7 +776,9 @@
    "title": "قصص العجائب في القرآن ١٢ — بائعة اللبن",
    "channel": "Cedars Art Production",
    "youtubeId": "IBt-UXeu-mg",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y078.json",
+   "durationSec": 788
   },
   {
    "id": "y079",
@@ -685,7 +786,9 @@
    "title": "قصص العجائب في القرآن ١٣ — أصحاب الرسّ (الجزء ١)",
    "channel": "Cedars Art Production",
    "youtubeId": "cmpJVc3Tycs",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y079.json",
+   "durationSec": 696
   },
   {
    "id": "y080",
@@ -693,7 +796,9 @@
    "title": "قصص العجائب في القرآن ١٤ — أصحاب الرسّ (الجزء ٢)",
    "channel": "Cedars Art Production",
    "youtubeId": "ap7hgAKm3W0",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y080.json",
+   "durationSec": 919
   },
   {
    "id": "y081",
@@ -701,7 +806,9 @@
    "title": "قصص العجائب في القرآن ١٥ — أصحاب الرسّ (الجزء ٣)",
    "channel": "Cedars Art Production",
    "youtubeId": "FGAGGSobbHs",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y081.json",
+   "durationSec": 1009
   },
   {
    "id": "y082",
@@ -809,7 +916,9 @@
    "title": "الأسد الجريح",
    "channel": "زاد الحروف",
    "youtubeId": "pw06jNXKhag",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y092.json",
+   "durationSec": 531
   },
   {
    "id": "y093",
@@ -817,7 +926,9 @@
    "title": "الأرنب والنمر والثعلب",
    "channel": "زاد الحروف",
    "youtubeId": "tszanVWZhek",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y093.json",
+   "durationSec": 409
   },
   {
    "id": "y094",
@@ -825,7 +936,9 @@
    "title": "ميمون الغشاش",
    "channel": "زاد الحروف",
    "youtubeId": "msAirUmCQhM",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y094.json",
+   "durationSec": 685
   },
   {
    "id": "y095",
@@ -833,7 +946,9 @@
    "title": "ميمون والأسد الشرير",
    "channel": "زاد الحروف",
    "youtubeId": "xTlZ5Sik4BQ",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y095.json",
+   "durationSec": 703
   },
   {
    "id": "y096",
@@ -841,7 +956,9 @@
    "title": "قنفوذ المخادع",
    "channel": "زاد الحروف",
    "youtubeId": "Y3flCv061tk",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y096.json",
+   "durationSec": 501
   },
   {
    "id": "y097",
@@ -849,7 +966,9 @@
    "title": "تحدي النمر والأسد",
    "channel": "زاد الحروف",
    "youtubeId": "BA6GQD4w9kY",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y097.json",
+   "durationSec": 576
   },
   {
    "id": "y098",
@@ -857,7 +976,9 @@
    "title": "الأسد والأرنب الشجاع",
    "channel": "زاد الحروف",
    "youtubeId": "VWoBpkEG9gE",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y098.json",
+   "durationSec": 671
   },
   {
    "id": "y099",
@@ -865,7 +986,9 @@
    "title": "الأرنب وطعام الشتاء",
    "channel": "زاد الحروف",
    "youtubeId": "y0MyG3vfUCE",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y099.json",
+   "durationSec": 413
   },
   {
    "id": "y100",
@@ -873,7 +996,9 @@
    "title": "مغارة الكنز",
    "channel": "زاد الحروف",
    "youtubeId": "7LJaZ7Gv4S0",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y100.json",
+   "durationSec": 4671
   },
   {
    "id": "y101",
@@ -881,7 +1006,9 @@
    "title": "الشبل ملك الغابة",
    "channel": "زاد الحروف",
    "youtubeId": "5W3NXKnRgDk",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y101.json",
+   "durationSec": 846
   },
   {
    "id": "y102",
@@ -889,7 +1016,9 @@
    "title": "الأسد المتكبر",
    "channel": "زاد الحروف",
    "youtubeId": "YaO3URch7Og",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y102.json",
+   "durationSec": 879
   },
   {
    "id": "y103",
@@ -897,7 +1026,9 @@
    "title": "الثعلب والأرنب",
    "channel": "زاد الحروف",
    "youtubeId": "6FBQghapEyg",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y103.json",
+   "durationSec": 577
   },
   {
    "id": "y104",
@@ -905,7 +1036,9 @@
    "title": "الذئب والخراف",
    "channel": "زاد الحروف",
    "youtubeId": "54ycjVc9MbI",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y104.json",
+   "durationSec": 212
   },
   {
    "id": "y105",
@@ -913,7 +1046,9 @@
    "title": "الطبيب ميمون",
    "channel": "زاد الحروف",
    "youtubeId": "eB3sCwwzZQo",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y105.json",
+   "durationSec": 862
   },
   {
    "id": "y106",
@@ -921,7 +1056,9 @@
    "title": "الإشاعة",
    "channel": "زاد الحروف",
    "youtubeId": "IK4TtTPGHjc",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y106.json",
+   "durationSec": 801
   },
   {
    "id": "y107",
@@ -929,7 +1066,9 @@
    "title": "الأفعى الشريرة",
    "channel": "زاد الحروف",
    "youtubeId": "PFwpDdSOaUQ",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y107.json",
+   "durationSec": 1013
   },
   {
    "id": "y108",
@@ -937,7 +1076,9 @@
    "title": "الإعصار",
    "channel": "زاد الحروف",
    "youtubeId": "VrTnpvX3gG4",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y108.json",
+   "durationSec": 825
   },
   {
    "id": "y109",
@@ -945,7 +1086,9 @@
    "title": "إنقاذ الغابة",
    "channel": "زاد الحروف",
    "youtubeId": "ONegO_IbMtY",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y109.json",
+   "durationSec": 806
   },
   {
    "id": "y110",
@@ -953,7 +1096,9 @@
    "title": "الأسد المزيف",
    "channel": "زاد الحروف",
    "youtubeId": "O3KkuVCZFvw",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y110.json",
+   "durationSec": 949
   },
   {
    "id": "y111",
@@ -961,7 +1106,9 @@
    "title": "مغامرات سالم ١٨ — عنبر في ورطة",
    "channel": "زاد الحروف",
    "youtubeId": "_Q82-qgjdQw",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y111.json",
+   "durationSec": 701
   },
   {
    "id": "y112",
@@ -969,7 +1116,9 @@
    "title": "مغامرات سالم ١٩ — يوم الرحلة",
    "channel": "زاد الحروف",
    "youtubeId": "Mh2Giw4RfjI",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y112.json",
+   "durationSec": 652
   },
   {
    "id": "y113",
@@ -977,7 +1126,9 @@
    "title": "مغامرات سالم ٢٠ — أبطال موسوعة غينيس",
    "channel": "زاد الحروف",
    "youtubeId": "C3Mm29yh8CI",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y113.json",
+   "durationSec": 723
   },
   {
    "id": "y114",
@@ -985,7 +1136,9 @@
    "title": "مغامرات سالم ٢١ — من السارق؟",
    "channel": "زاد الحروف",
    "youtubeId": "RkR-bcc2Icg",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y114.json",
+   "durationSec": 632
   },
   {
    "id": "y115",
@@ -993,7 +1146,9 @@
    "title": "مغامرات سالم ٢٢ — لن أعود للمنزل",
    "channel": "زاد الحروف",
    "youtubeId": "XP_q4sMVEA4",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y115.json",
+   "durationSec": 822
   },
   {
    "id": "y116",
@@ -1001,7 +1156,9 @@
    "title": "مغامرات سالم ٢٣ — أمسكنا اللص",
    "channel": "زاد الحروف",
    "youtubeId": "02dMel5W52I",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y116.json",
+   "durationSec": 726
   },
   {
    "id": "y117",
@@ -1009,7 +1166,9 @@
    "title": "مغامرات سالم ٢٤ — البطل الحقيقي",
    "channel": "زاد الحروف",
    "youtubeId": "-8f8ohJSCYQ",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y117.json",
+   "durationSec": 746
   },
   {
    "id": "y118",
@@ -1152,7 +1311,9 @@
    "title": "حكاية الولد الكسول",
    "channel": "Arabic Fairy Tales قصص اطفال",
    "youtubeId": "qW2Fh2hpB94",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y133.json",
+   "durationSec": 1979
   }
  ]
 }
