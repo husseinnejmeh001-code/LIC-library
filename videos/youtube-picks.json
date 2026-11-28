@@ -6,7 +6,9 @@
    "title": "The Lion and the Mouse",
    "channel": "HeyKids - Bedtimes Stories",
    "youtubeId": "xeBMOdQy2mM",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y001.json",
+   "durationSec": 424
   },
   {
    "id": "y002",
@@ -14,7 +16,9 @@
    "title": "The Thirsty Crow",
    "channel": "Kid2teen Tv",
    "youtubeId": "V7xBv7eej-Q",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y002.json",
+   "durationSec": 113
   },
   {
    "id": "y003",
@@ -22,7 +26,9 @@
    "title": "The Fox and the Grapes",
    "channel": "The Wise Owl Tales",
    "youtubeId": "O0y6mZOvyHc",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y003.json",
+   "durationSec": 449
   },
   {
    "id": "y004",
@@ -30,7 +36,9 @@
    "title": "The Ant and the Grasshopper (3D)",
    "channel": "Tiny Tween",
    "youtubeId": "gjJAycCDltI",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y004.json",
+   "durationSec": 560
   },
   {
    "id": "y005",
@@ -38,7 +46,9 @@
    "title": "The Clever Fox and the Greedy Hen",
    "channel": "T-Series Kids Hut",
    "youtubeId": "CYRjVd3MWig",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y005.json",
+   "durationSec": 462
   },
   {
    "id": "y006",
@@ -46,7 +56,9 @@
    "title": "The Mouse and the Bull",
    "channel": "Joyful jelin",
    "youtubeId": "Zf2oJ9wn5VE",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y006.json",
+   "durationSec": 386
   },
   {
    "id": "y007",
@@ -54,7 +66,9 @@
    "title": "Bini & Bella – Helping Others (3D)",
    "channel": "Bini Bella — The Little Explorers",
    "youtubeId": "0qXFfO9EWyk",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y007.json",
+   "durationSec": 54
   },
   {
    "id": "y008",
@@ -62,7 +76,9 @@
    "title": "The Tortoise and the Ducks",
    "channel": "Super Kids",
    "youtubeId": "jAJhB86T9Yc",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y008.json",
+   "durationSec": 150
   },
   {
    "id": "y009",
@@ -191,7 +207,8 @@
    "channel": "The Fable Cottage",
    "youtubeId": "1DeQVnSxcLk",
    "language": "en",
-   "durationSec": 110
+   "durationSec": 110,
+   "transcriptFile": "y024.json"
   },
   {
    "id": "y025",
@@ -200,7 +217,8 @@
    "channel": "The Fable Cottage",
    "youtubeId": "TgnjPudDyLk",
    "language": "en",
-   "durationSec": 135
+   "durationSec": 135,
+   "transcriptFile": "y025.json"
   },
   {
    "id": "y026",
@@ -209,7 +227,8 @@
    "channel": "The Fable Cottage",
    "youtubeId": "_6mlmRJHxNo",
    "language": "en",
-   "durationSec": 159
+   "durationSec": 159,
+   "transcriptFile": "y026.json"
   },
   {
    "id": "y027",
@@ -218,7 +237,8 @@
    "channel": "The Fable Cottage",
    "youtubeId": "rF8GM3NItq0",
    "language": "en",
-   "durationSec": 162
+   "durationSec": 162,
+   "transcriptFile": "y027.json"
   },
   {
    "id": "y028",
@@ -227,7 +247,8 @@
    "channel": "The Fable Cottage",
    "youtubeId": "_z6ZIwKu1bY",
    "language": "en",
-   "durationSec": 200
+   "durationSec": 200,
+   "transcriptFile": "y028.json"
   },
   {
    "id": "y029",
@@ -236,7 +257,8 @@
    "channel": "The Fable Cottage",
    "youtubeId": "w6199XN1Gyk",
    "language": "en",
-   "durationSec": 200
+   "durationSec": 200,
+   "transcriptFile": "y029.json"
   },
   {
    "id": "y030",
@@ -343,7 +365,9 @@
    "title": "The Three Little Pigs and the Big Bad Wolf",
    "channel": "Twinkle Tales Time",
    "youtubeId": "hZN5fMrsg7c",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y041.json",
+   "durationSec": 354
   },
   {
    "id": "y042",
@@ -351,7 +375,9 @@
    "title": "The Bear and the Bee",
    "channel": "Twinkle Tales Time",
    "youtubeId": "sLditfp8Xjc",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y042.json",
+   "durationSec": 248
   },
   {
    "id": "y043",
@@ -359,7 +385,9 @@
    "title": "Healthy Food vs Junk Food",
    "channel": "Twinkle Tales Time",
    "youtubeId": "XrCCmrQut7Y",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y043.json",
+   "durationSec": 216
   },
   {
    "id": "y044",
@@ -367,7 +395,9 @@
    "title": "The Fox and the Crow",
    "channel": "Twinkle Tales Time",
    "youtubeId": "cWR8Yb3pxCo",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y044.json",
+   "durationSec": 243
   },
   {
    "id": "y045",
@@ -375,7 +405,9 @@
    "title": "The Princess and the Pea",
    "channel": "Twinkle Tales Time",
    "youtubeId": "4Wcp7CVfd1Y",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y045.json",
+   "durationSec": 212
   },
   {
    "id": "y046",
@@ -383,7 +415,9 @@
    "title": "The Three Billy Goats Gruff",
    "channel": "Twinkle Tales Time",
    "youtubeId": "Ej2FGLrjd1M",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y046.json",
+   "durationSec": 487
   },
   {
    "id": "y047",
@@ -391,7 +425,9 @@
    "title": "The Lion, the Mouse and the Sleepy Bear",
    "channel": "Twinkle Tales Time",
    "youtubeId": "wzcrAv8aD5E",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y047.json",
+   "durationSec": 362
   },
   {
    "id": "y048",
@@ -399,7 +435,9 @@
    "title": "The Lazy Girl",
    "channel": "Twinkle Tales Time",
    "youtubeId": "NOuyISkQkt0",
-   "language": "en"
+   "language": "en",
+   "transcriptFile": "y048.json",
+   "durationSec": 361
   },
   {
    "id": "y049",
@@ -671,7 +709,9 @@
    "title": "سباق الأرنب والسلحفاة",
    "channel": "زاد الحروف",
    "youtubeId": "Mia3gOq3JMw",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y082.json",
+   "durationSec": 919
   },
   {
    "id": "y083",
@@ -679,7 +719,9 @@
    "title": "سباق الأرانب",
    "channel": "زاد الحروف",
    "youtubeId": "infD4jQBqvc",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y083.json",
+   "durationSec": 581
   },
   {
    "id": "y084",
@@ -687,7 +729,9 @@
    "title": "الأرنب الشجاع",
    "channel": "زاد الحروف",
    "youtubeId": "1wluFF7xwaM",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y084.json",
+   "durationSec": 653
   },
   {
    "id": "y085",
@@ -695,7 +739,9 @@
    "title": "الأرنب الصادق",
    "channel": "زاد الحروف",
    "youtubeId": "CKTu4hwjO1s",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y085.json",
+   "durationSec": 300
   },
   {
    "id": "y086",
@@ -703,7 +749,9 @@
    "title": "أرنوب المهمل",
    "channel": "زاد الحروف",
    "youtubeId": "X7QVe4odUJ4",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y086.json",
+   "durationSec": 484
   },
   {
    "id": "y087",
@@ -711,7 +759,9 @@
    "title": "الأرنب الذهبي",
    "channel": "زاد الحروف",
    "youtubeId": "SqpK1MfliZs",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y087.json",
+   "durationSec": 991
   },
   {
    "id": "y088",
@@ -719,7 +769,9 @@
    "title": "الفيل الشجاع",
    "channel": "زاد الحروف",
    "youtubeId": "R-5BuoBiGGI",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y088.json",
+   "durationSec": 438
   },
   {
    "id": "y089",
@@ -727,7 +779,9 @@
    "title": "اتحاد الأرانب ضد الثعلب",
    "channel": "زاد الحروف",
    "youtubeId": "IgiCwWu-B2I",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y089.json",
+   "durationSec": 579
   },
   {
    "id": "y090",
@@ -735,7 +789,9 @@
    "title": "الثعلب والسلحفاة",
    "channel": "زاد الحروف",
    "youtubeId": "Duuu_ba35Dc",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y090.json",
+   "durationSec": 411
   },
   {
    "id": "y091",
@@ -743,7 +799,9 @@
    "title": "الأسد والسلحفاة",
    "channel": "زاد الحروف",
    "youtubeId": "X0QvpToe-RI",
-   "language": "ar"
+   "language": "ar",
+   "transcriptFile": "y091.json",
+   "durationSec": 470
   },
   {
    "id": "y092",
@@ -951,6 +1009,149 @@
    "title": "مغامرات سالم ٢٤ — البطل الحقيقي",
    "channel": "زاد الحروف",
    "youtubeId": "-8f8ohJSCYQ",
+   "language": "ar"
+  },
+  {
+   "id": "y118",
+   "grade": 1,
+   "title": "الخنازير الثلاثة",
+   "channel": "Arabic Fairy Tales قصص اطفال",
+   "youtubeId": "7zuUs6pEtZY",
+   "language": "ar",
+   "transcriptFile": "7zuUs6pEtZY.json"
+  },
+  {
+   "id": "y119",
+   "grade": 1,
+   "title": "حكاية الذئب والسبع خراف",
+   "channel": "Arabic Fairy Tales قصص اطفال",
+   "youtubeId": "duU87ZbG4rU",
+   "language": "ar",
+   "transcriptFile": "duU87ZbG4rU.json"
+  },
+  {
+   "id": "y120",
+   "grade": 1,
+   "title": "قصة وردات عيدة",
+   "channel": "قصص ليلا",
+   "youtubeId": "fcjDGjtOYno",
+   "language": "ar",
+   "transcriptFile": "fcjDGjtOYno.json"
+  },
+  {
+   "id": "y121",
+   "grade": 1,
+   "title": "الطنجرة السحرية",
+   "channel": "قصص ليلا",
+   "youtubeId": "PxelMtpccVQ",
+   "language": "ar",
+   "transcriptFile": "PxelMtpccVQ.json"
+  },
+  {
+   "id": "y122",
+   "grade": 1,
+   "title": "الأسد والفأر",
+   "channel": "Arabic Fairy Tales قصص اطفال",
+   "youtubeId": "rvsP4tnrKzQ",
+   "language": "ar",
+   "transcriptFile": "rvsP4tnrKzQ.json"
+  },
+  {
+   "id": "y123",
+   "grade": 2,
+   "title": "السلحفاة والأرنب",
+   "channel": "KONDOSAN عربي",
+   "youtubeId": "6Z9NyGkdsTQ",
+   "language": "ar",
+   "transcriptFile": "6Z9NyGkdsTQ.json"
+  },
+  {
+   "id": "y124",
+   "grade": 2,
+   "title": "الثعلب والغراب",
+   "channel": "Arabic Fairy Tales قصص اطفال",
+   "youtubeId": "igWj04eJ6NU",
+   "language": "ar",
+   "transcriptFile": "igWj04eJ6NU.json"
+  },
+  {
+   "id": "y125",
+   "grade": 2,
+   "title": "البطة القبيحة",
+   "channel": "Arabic Fairy Tales قصص اطفال",
+   "youtubeId": "W8rkC-uxzps",
+   "language": "ar",
+   "transcriptFile": "W8rkC-uxzps.json"
+  },
+  {
+   "id": "y126",
+   "grade": 2,
+   "title": "الفأر الجبان يواجه الأسد",
+   "channel": "Arabic Fairy Tales قصص اطفال",
+   "youtubeId": "zn9zVtZOoKE",
+   "language": "ar",
+   "transcriptFile": "zn9zVtZOoKE.json"
+  },
+  {
+   "id": "y127",
+   "grade": 3,
+   "title": "سندريلا",
+   "channel": "Arabic Fairy Tales قصص اطفال",
+   "youtubeId": "2BZBE0IAk7U",
+   "language": "ar",
+   "transcriptFile": "2BZBE0IAk7U.json"
+  },
+  {
+   "id": "y128",
+   "grade": 3,
+   "title": "السنجاب زكي",
+   "channel": "قصص ليلا",
+   "youtubeId": "CUfHYdUQSeE",
+   "language": "ar",
+   "transcriptFile": "CUfHYdUQSeE.json"
+  },
+  {
+   "id": "y129",
+   "grade": 3,
+   "title": "ليلى والذئب",
+   "channel": "KONDOSAN عربي",
+   "youtubeId": "Dhp7yV_4L7A",
+   "language": "ar",
+   "transcriptFile": "Dhp7yV_4L7A.json"
+  },
+  {
+   "id": "y130",
+   "grade": 3,
+   "title": "جاك ونبتة الفاصوليا",
+   "channel": "KONDOSAN عربي",
+   "youtubeId": "RqlNYmQTVTI",
+   "language": "ar",
+   "transcriptFile": "RqlNYmQTVTI.json"
+  },
+  {
+   "id": "y131",
+   "grade": 4,
+   "title": "القط ذو الحذاء",
+   "channel": "Arabic Fairy Tales قصص اطفال",
+   "youtubeId": "6yBaLy5ZSG0",
+   "language": "ar",
+   "transcriptFile": "6yBaLy5ZSG0.json"
+  },
+  {
+   "id": "y132",
+   "grade": 4,
+   "title": "تومبلينا",
+   "channel": "Arabic Fairy Tales قصص اطفال",
+   "youtubeId": "lra6wPuYG0s",
+   "language": "ar",
+   "transcriptFile": "lra6wPuYG0s.json"
+  },
+  {
+   "id": "y133",
+   "grade": 4,
+   "title": "حكاية الولد الكسول",
+   "channel": "Arabic Fairy Tales قصص اطفال",
+   "youtubeId": "qW2Fh2hpB94",
    "language": "ar"
   }
  ]
