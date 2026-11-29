@@ -1,6 +1,6 @@
 // LIC Library service worker: lets the library open without internet and keeps what students already opened.
-// The build replaces 20261129143456 so each new publish takes over cleanly.
-const VERSION = '20261129143456';
+// The build replaces 20261129144241 so each new publish takes over cleanly.
+const VERSION = '20261129144241';
 const SHELL = `lic-shell-${VERSION}`;
 const DATA = 'lic-data-v1'; // transcripts, quizzes, fonts, icons: kept across versions
 const PICS = 'lic-pictures-v1'; // story pictures from YouTube
@@ -56,6 +56,8 @@ self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET') return; // quiz marks and everything else that sends data go straight out
   const url = new URL(req.url);
+  // Videos stream in pieces (range requests, especially on iPhone): leave them to the network/HTTP cache.
+  if (/\.(mp4|mov|webm)$/.test(url.pathname)) return;
   if (url.origin === self.location.origin) {
     if (req.mode === 'navigate' || FRESH.some((r) => r.test(url.pathname))) {
       e.respondWith(networkFirst(req, SHELL));
