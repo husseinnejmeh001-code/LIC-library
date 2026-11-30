@@ -1,7 +1,7 @@
 {
   "name": "LIC Adam Academy Library",
   "short_name": "LIC Library",
-  "description": "Animated stories in Arabic and English with transcripts and quizzes for Grades 1–9.",
+  "description": "Animated stories in Arabic and English with transcripts and quizzes for KG to Grade 9.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
