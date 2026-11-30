@@ -218,7 +218,9 @@
       "youtubeId": "SZQGrcpJJ8A",
       "language": "en",
       "transcriptFile": "y022.json",
-      "durationSec": 358
+      "durationSec": 358,
+      "archived": true,
+      "archivedNote": "Grades 7-9 replaced by short educational videos (Nov 2026)"
     },
     {
       "id": "y023",
@@ -228,7 +230,9 @@
       "youtubeId": "rzyVk-j9ql4",
       "language": "en",
       "transcriptFile": "y023.json",
-      "durationSec": 251
+      "durationSec": 251,
+      "archived": true,
+      "archivedNote": "Grades 7-9 replaced by short educational videos (Nov 2026)"
     },
     {
       "id": "y024",
@@ -528,7 +532,9 @@
       "youtubeId": "54paxeyZt78",
       "language": "en",
       "transcriptFile": "y053.json",
-      "durationSec": 1351
+      "durationSec": 1351,
+      "archived": true,
+      "archivedNote": "Grades 7-9 replaced by short educational videos (Nov 2026)"
     },
     {
       "id": "y054",
@@ -538,7 +544,9 @@
       "youtubeId": "DBNEgOl8-MM",
       "language": "en",
       "transcriptFile": "y054.json",
-      "durationSec": 1132
+      "durationSec": 1132,
+      "archived": true,
+      "archivedNote": "Grades 7-9 replaced by short educational videos (Nov 2026)"
     },
     {
       "id": "y055",
@@ -548,7 +556,9 @@
       "youtubeId": "JSw2qlZ4lx0",
       "language": "en",
       "transcriptFile": "y055.json",
-      "durationSec": 442
+      "durationSec": 442,
+      "archived": true,
+      "archivedNote": "Grades 7-9 replaced by short educational videos (Nov 2026)"
     },
     {
       "id": "y056",
@@ -558,7 +568,9 @@
       "youtubeId": "pRAalfvUECI",
       "language": "en",
       "transcriptFile": "y056.json",
-      "durationSec": 1031
+      "durationSec": 1031,
+      "archived": true,
+      "archivedNote": "Grades 7-9 replaced by short educational videos (Nov 2026)"
     },
     {
       "id": "y057",
@@ -568,7 +580,9 @@
       "youtubeId": "1wbSS-ba37s",
       "language": "en",
       "transcriptFile": "y057.json",
-      "durationSec": 1582
+      "durationSec": 1582,
+      "archived": true,
+      "archivedNote": "Grades 7-9 replaced by short educational videos (Nov 2026)"
     },
     {
       "id": "y058",
@@ -578,7 +592,9 @@
       "youtubeId": "dxqWgcyZTNo",
       "language": "en",
       "transcriptFile": "y058.json",
-      "durationSec": 1017
+      "durationSec": 1017,
+      "archived": true,
+      "archivedNote": "Grades 7-9 replaced by short educational videos (Nov 2026)"
     },
     {
       "id": "y059",
@@ -588,7 +604,9 @@
       "youtubeId": "V9EvzHkJ5QE",
       "language": "en",
       "transcriptFile": "y059.json",
-      "durationSec": 36192
+      "durationSec": 36192,
+      "archived": true,
+      "archivedNote": "Grades 7-9 replaced by short educational videos (Nov 2026)"
     },
     {
       "id": "y060",
@@ -598,7 +616,9 @@
       "youtubeId": "mDTFaDpzEcM",
       "language": "en",
       "transcriptFile": "y060.json",
-      "durationSec": 773
+      "durationSec": 773,
+      "archived": true,
+      "archivedNote": "Grades 7-9 replaced by short educational videos (Nov 2026)"
     },
     {
       "id": "y061",
@@ -608,7 +628,9 @@
       "youtubeId": "FlMhmnrUGNA",
       "language": "en",
       "transcriptFile": "y061.json",
-      "durationSec": 929
+      "durationSec": 929,
+      "archived": true,
+      "archivedNote": "Grades 7-9 replaced by short educational videos (Nov 2026)"
     },
     {
       "id": "y062",
@@ -618,7 +640,9 @@
       "youtubeId": "GnNoDH7dDfI",
       "language": "en",
       "transcriptFile": "y062.json",
-      "durationSec": 1257
+      "durationSec": 1257,
+      "archived": true,
+      "archivedNote": "Grades 7-9 replaced by short educational videos (Nov 2026)"
     },
     {
       "id": "y063",
@@ -628,7 +652,9 @@
       "youtubeId": "I8YY0Ff6yYY",
       "language": "en",
       "transcriptFile": "y063.json",
-      "durationSec": 844
+      "durationSec": 844,
+      "archived": true,
+      "archivedNote": "Grades 7-9 replaced by short educational videos (Nov 2026)"
     },
     {
       "id": "y064",
@@ -638,7 +664,9 @@
       "youtubeId": "Xq7fE9udy_s",
       "language": "en",
       "transcriptFile": "y064.json",
-      "durationSec": 1139
+      "durationSec": 1139,
+      "archived": true,
+      "archivedNote": "Grades 7-9 replaced by short educational videos (Nov 2026)"
     },
     {
       "id": "y065",
@@ -648,7 +676,9 @@
       "youtubeId": "HbDh9LU1tXM",
       "language": "en",
       "transcriptFile": "y065.json",
-      "durationSec": 1070
+      "durationSec": 1070,
+      "archived": true,
+      "archivedNote": "Grades 7-9 replaced by short educational videos (Nov 2026)"
     },
     {
       "id": "y066",
@@ -658,7 +688,9 @@
       "youtubeId": "yQ_J_MO1stc",
       "language": "en",
       "transcriptFile": "y066.json",
-      "durationSec": 4
+      "durationSec": 4,
+      "archived": true,
+      "archivedNote": "Grades 7-9 replaced by short educational videos (Nov 2026)"
     },
     {
       "id": "y067",
@@ -728,7 +760,9 @@
       "youtubeId": "EU4EIa89D0U",
       "language": "ar",
       "transcriptFile": "y073.json",
-      "durationSec": 844
+      "durationSec": 844,
+      "archived": true,
+      "archivedNote": "Grades 7-9 replaced by short educational videos (Nov 2026)"
     },
     {
       "id": "y074",
@@ -738,7 +772,9 @@
       "youtubeId": "DlmEJC2Pq-c",
       "language": "ar",
       "transcriptFile": "y074.json",
-      "durationSec": 941
+      "durationSec": 941,
+      "archived": true,
+      "archivedNote": "Grades 7-9 replaced by short educational videos (Nov 2026)"
     },
     {
       "id": "y075",
@@ -748,7 +784,9 @@
       "youtubeId": "kVdYM4xzpCo",
       "language": "ar",
       "transcriptFile": "y075.json",
-      "durationSec": 36076
+      "durationSec": 36076,
+      "archived": true,
+      "archivedNote": "Grades 7-9 replaced by short educational videos (Nov 2026)"
     },
     {
       "id": "y076",
@@ -758,7 +796,9 @@
       "youtubeId": "3--KpOCTSrw",
       "language": "ar",
       "transcriptFile": "y076.json",
-      "durationSec": 822
+      "durationSec": 822,
+      "archived": true,
+      "archivedNote": "Grades 7-9 replaced by short educational videos (Nov 2026)"
     },
     {
       "id": "y077",
@@ -788,7 +828,9 @@
       "youtubeId": "cmpJVc3Tycs",
       "language": "ar",
       "transcriptFile": "y079.json",
-      "durationSec": 696
+      "durationSec": 696,
+      "archived": true,
+      "archivedNote": "Grades 7-9 replaced by short educational videos (Nov 2026)"
     },
     {
       "id": "y080",
@@ -798,7 +840,9 @@
       "youtubeId": "ap7hgAKm3W0",
       "language": "ar",
       "transcriptFile": "y080.json",
-      "durationSec": 919
+      "durationSec": 919,
+      "archived": true,
+      "archivedNote": "Grades 7-9 replaced by short educational videos (Nov 2026)"
     },
     {
       "id": "y081",
@@ -808,7 +852,9 @@
       "youtubeId": "FGAGGSobbHs",
       "language": "ar",
       "transcriptFile": "y081.json",
-      "durationSec": 1009
+      "durationSec": 1009,
+      "archived": true,
+      "archivedNote": "Grades 7-9 replaced by short educational videos (Nov 2026)"
     },
     {
       "id": "y082",
@@ -1545,6 +1591,306 @@
       "youtubeId": "D7prrZ2vzzk",
       "language": "en",
       "durationSec": 0
+    },
+    {
+      "id": "y158",
+      "grade": 7,
+      "title": "What happens if you accidentally eat moldy food?",
+      "channel": "TED-Ed",
+      "youtubeId": "1IVlILdETAw",
+      "language": "en",
+      "durationSec": 0
+    },
+    {
+      "id": "y159",
+      "grade": 7,
+      "title": "Why is pepper such a popular spice?",
+      "channel": "TED-Ed",
+      "youtubeId": "aDblEBU41nA",
+      "language": "en",
+      "durationSec": 0
+    },
+    {
+      "id": "y160",
+      "grade": 7,
+      "title": "The simple story of photosynthesis and food",
+      "channel": "TED-Ed",
+      "youtubeId": "eo5XndJaz-Y",
+      "language": "en",
+      "durationSec": 0
+    },
+    {
+      "id": "y161",
+      "grade": 7,
+      "title": "What if you didn't brush your teeth for a year?",
+      "channel": "TED-Ed",
+      "youtubeId": "8RPK5KwYhgA",
+      "language": "en",
+      "durationSec": 0
+    },
+    {
+      "id": "y162",
+      "grade": 7,
+      "title": "This animal could live forever… and you’ve never heard of it",
+      "channel": "TED-Ed",
+      "youtubeId": "NPJ9KZqrl50",
+      "language": "en",
+      "durationSec": 0
+    },
+    {
+      "id": "y163",
+      "grade": 7,
+      "title": "Can you solve the Billy Bonka riddle?",
+      "channel": "TED-Ed",
+      "youtubeId": "8EtdC9Bjubk",
+      "language": "en",
+      "durationSec": 0
+    },
+    {
+      "id": "y164",
+      "grade": 7,
+      "title": "درعٌ لزج",
+      "channel": "National Geographic العربية",
+      "youtubeId": "QYRYStStX8w",
+      "language": "ar",
+      "durationSec": 0
+    },
+    {
+      "id": "y165",
+      "grade": 7,
+      "title": "أوركيد القرد",
+      "channel": "National Geographic العربية",
+      "youtubeId": "ts3MBInxYiM",
+      "language": "ar",
+      "durationSec": 0
+    },
+    {
+      "id": "y166",
+      "grade": 7,
+      "title": "الباندا الحمراء",
+      "channel": "National Geographic العربية",
+      "youtubeId": "UAM0w1zXXf8",
+      "language": "ar",
+      "durationSec": 0
+    },
+    {
+      "id": "y167",
+      "grade": 7,
+      "title": "ضفدع الثور الإفريقي: شرسٌ وحنون",
+      "channel": "National Geographic العربية",
+      "youtubeId": "sFPk4_FvJ0Q",
+      "language": "ar",
+      "durationSec": 0
+    },
+    {
+      "id": "y168",
+      "grade": 7,
+      "title": "سلحفاة عالقة بين الصخور",
+      "channel": "National Geographic العربية",
+      "youtubeId": "AlQXz1DStvg",
+      "language": "ar",
+      "durationSec": 0
+    },
+    {
+      "id": "y169",
+      "grade": 8,
+      "title": "Is salt the most important ingredient in history?",
+      "channel": "TED-Ed",
+      "youtubeId": "nBVuemyrMgE",
+      "language": "en",
+      "durationSec": 0
+    },
+    {
+      "id": "y170",
+      "grade": 8,
+      "title": "The three words that power every device you own",
+      "channel": "TED-Ed",
+      "youtubeId": "dkocGur84i8",
+      "language": "en",
+      "durationSec": 0
+    },
+    {
+      "id": "y171",
+      "grade": 8,
+      "title": "How much would it cost to buy the Sun?",
+      "channel": "TED-Ed",
+      "youtubeId": "Bl2-u7HcheQ",
+      "language": "en",
+      "durationSec": 0
+    },
+    {
+      "id": "y172",
+      "grade": 8,
+      "title": "How a single-celled organism almost wiped out life on Earth",
+      "channel": "TED-Ed",
+      "youtubeId": "dO2xx-aeZ4w",
+      "language": "en",
+      "durationSec": 0
+    },
+    {
+      "id": "y173",
+      "grade": 8,
+      "title": "5 sneaky ways stores get you to spend more",
+      "channel": "TED-Ed",
+      "youtubeId": "a_4eFB8pPwI",
+      "language": "en",
+      "durationSec": 0
+    },
+    {
+      "id": "y174",
+      "grade": 8,
+      "title": "Why is Queen Victoria so controversial?",
+      "channel": "TED-Ed",
+      "youtubeId": "JjhrN0FcHpM",
+      "language": "en",
+      "durationSec": 0
+    },
+    {
+      "id": "y175",
+      "grade": 8,
+      "title": "ميغارابتور: المفترس الضخم",
+      "channel": "National Geographic العربية",
+      "youtubeId": "0l8lutzqH1A",
+      "language": "ar",
+      "durationSec": 0
+    },
+    {
+      "id": "y176",
+      "grade": 8,
+      "title": "مائدة مفتوحة في الأعماق",
+      "channel": "National Geographic العربية",
+      "youtubeId": "ZXzQW8Kdtb0",
+      "language": "ar",
+      "durationSec": 0
+    },
+    {
+      "id": "y177",
+      "grade": 8,
+      "title": "مضادات حيوية من دم التماسيح",
+      "channel": "National Geographic العربية",
+      "youtubeId": "FN2Mrtp6ZPE",
+      "language": "ar",
+      "durationSec": 0
+    },
+    {
+      "id": "y178",
+      "grade": 8,
+      "title": "مصنع كيميائي يؤدي 500 وظيفة",
+      "channel": "National Geographic العربية",
+      "youtubeId": "bhc3Q3Mzhr0",
+      "language": "ar",
+      "durationSec": 0
+    },
+    {
+      "id": "y179",
+      "grade": 8,
+      "title": "انسلاخٌ كارثي",
+      "channel": "National Geographic العربية",
+      "youtubeId": "IE1gom0Cioc",
+      "language": "ar",
+      "durationSec": 0
+    },
+    {
+      "id": "y180",
+      "grade": 9,
+      "title": "5 of the most dangerous scientific discoveries",
+      "channel": "TED-Ed",
+      "youtubeId": "fqL9dt6QHWg",
+      "language": "en",
+      "durationSec": 0
+    },
+    {
+      "id": "y181",
+      "grade": 9,
+      "title": "Nature's smallest factory: The Calvin cycle",
+      "channel": "TED-Ed",
+      "youtubeId": "0UzMaoaXKaM",
+      "language": "en",
+      "durationSec": 0
+    },
+    {
+      "id": "y182",
+      "grade": 9,
+      "title": "Which is better: Buying or renting a home?",
+      "channel": "TED-Ed",
+      "youtubeId": "h6CmKF-mN2U",
+      "language": "en",
+      "durationSec": 0
+    },
+    {
+      "id": "y183",
+      "grade": 9,
+      "title": "3 things to never do with a credit card",
+      "channel": "TED-Ed",
+      "youtubeId": "av3zdxYvCp8",
+      "language": "en",
+      "durationSec": 0
+    },
+    {
+      "id": "y184",
+      "grade": 9,
+      "title": "How to effectively use visuals in your presentation",
+      "channel": "TED-Ed",
+      "youtubeId": "bw5tzcoEG88",
+      "language": "en",
+      "durationSec": 0
+    },
+    {
+      "id": "y185",
+      "grade": 9,
+      "title": "How to present your ideas effectively",
+      "channel": "TED-Ed",
+      "youtubeId": "1uTRlM6MbMo",
+      "language": "en",
+      "durationSec": 0
+    },
+    {
+      "id": "y186",
+      "grade": 9,
+      "title": "غودزيلا المجرات",
+      "channel": "National Geographic العربية",
+      "youtubeId": "j8u9iA_Vmq4",
+      "language": "ar",
+      "durationSec": 0
+    },
+    {
+      "id": "y187",
+      "grade": 9,
+      "title": "كوكب يمطر حديدًا",
+      "channel": "National Geographic العربية",
+      "youtubeId": "7aE2EkgA2v8",
+      "language": "ar",
+      "durationSec": 0
+    },
+    {
+      "id": "y188",
+      "grade": 9,
+      "title": "أشعة الموت",
+      "channel": "National Geographic العربية",
+      "youtubeId": "r_qwaNU7MPQ",
+      "language": "ar",
+      "durationSec": 0
+    },
+    {
+      "id": "y189",
+      "grade": 9,
+      "title": "حُمى القش القمرية",
+      "channel": "National Geographic العربية",
+      "youtubeId": "WdbpHDOmUNk",
+      "language": "ar",
+      "durationSec": 0
+    },
+    {
+      "id": "y190",
+      "grade": 9,
+      "title": "أومواموا: زائر من الفضاء العميق",
+      "channel": "National Geographic العربية",
+      "youtubeId": "BMXk87IKVVg",
+      "language": "ar",
+      "durationSec": 0
     }
+  ],
+  "archivedUploads": [
+    "v063"
   ]
 }
