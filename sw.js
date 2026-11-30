@@ -1,6 +1,6 @@
 // LIC Library service worker: lets the library open without internet and keeps what students already opened.
-// The build replaces 20261130081001 so each new publish takes over cleanly.
-const VERSION = '20261130081001';
+// The build replaces 20261130091619 so each new publish takes over cleanly.
+const VERSION = '20261130091619';
 const SHELL = `lic-shell-${VERSION}`;
 const DATA = 'lic-data-v1'; // transcripts, quizzes, fonts, icons: kept across versions
 const PICS = 'lic-pictures-v1'; // story pictures from YouTube
