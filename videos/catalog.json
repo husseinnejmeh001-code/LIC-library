@@ -1505,7 +1505,7 @@
    "durationSec": 315,
    "vertical": false,
    "channel": "TED-Ed",
-   "hasQuiz": false
+   "hasQuiz": true
   },
   {
    "id": "y159",
@@ -1516,7 +1516,7 @@
    "durationSec": 288,
    "vertical": false,
    "channel": "TED-Ed",
-   "hasQuiz": false
+   "hasQuiz": true
   },
   {
    "id": "y160",
@@ -1527,7 +1527,7 @@
    "durationSec": 196,
    "vertical": false,
    "channel": "TED-Ed",
-   "hasQuiz": false
+   "hasQuiz": true
   },
   {
    "id": "y161",
@@ -1538,7 +1538,7 @@
    "durationSec": 225,
    "vertical": false,
    "channel": "TED-Ed",
-   "hasQuiz": false
+   "hasQuiz": true
   },
   {
    "id": "y162",
@@ -1549,7 +1549,7 @@
    "durationSec": 252,
    "vertical": false,
    "channel": "TED-Ed",
-   "hasQuiz": false
+   "hasQuiz": true
   },
   {
    "id": "y163",
@@ -1560,7 +1560,7 @@
    "durationSec": 336,
    "vertical": false,
    "channel": "TED-Ed",
-   "hasQuiz": false
+   "hasQuiz": true
   },
   {
    "id": "y164",
@@ -1571,7 +1571,7 @@
    "durationSec": 104,
    "vertical": false,
    "channel": "National Geographic العربية",
-   "hasQuiz": false
+   "hasQuiz": true
   },
   {
    "id": "y165",
@@ -1582,7 +1582,7 @@
    "durationSec": 56,
    "vertical": false,
    "channel": "National Geographic العربية",
-   "hasQuiz": false
+   "hasQuiz": true
   },
   {
    "id": "y166",
@@ -1593,7 +1593,7 @@
    "durationSec": 51,
    "vertical": false,
    "channel": "National Geographic العربية",
-   "hasQuiz": false
+   "hasQuiz": true
   },
   {
    "id": "y167",
@@ -1604,7 +1604,7 @@
    "durationSec": 68,
    "vertical": false,
    "channel": "National Geographic العربية",
-   "hasQuiz": false
+   "hasQuiz": true
   },
   {
    "id": "y168",
@@ -1615,7 +1615,7 @@
    "durationSec": 26,
    "vertical": false,
    "channel": "National Geographic العربية",
-   "hasQuiz": false
+   "hasQuiz": true
   },
   {
    "id": "y169",
@@ -1626,7 +1626,7 @@
    "durationSec": 258,
    "vertical": false,
    "channel": "TED-Ed",
-   "hasQuiz": false
+   "hasQuiz": true
   },
   {
    "id": "y170",
@@ -1637,7 +1637,7 @@
    "durationSec": 208,
    "vertical": false,
    "channel": "TED-Ed",
-   "hasQuiz": false
+   "hasQuiz": true
   },
   {
    "id": "y171",
@@ -1648,7 +1648,7 @@
    "durationSec": 294,
    "vertical": false,
    "channel": "TED-Ed",
-   "hasQuiz": false
+   "hasQuiz": true
   },
   {
    "id": "y172",
@@ -1659,7 +1659,7 @@
    "durationSec": 237,
    "vertical": false,
    "channel": "TED-Ed",
-   "hasQuiz": false
+   "hasQuiz": true
   },
   {
    "id": "y173",
@@ -1670,7 +1670,7 @@
    "durationSec": 309,
    "vertical": false,
    "channel": "TED-Ed",
-   "hasQuiz": false
+   "hasQuiz": true
   },
   {
    "id": "y174",
@@ -1681,7 +1681,7 @@
    "durationSec": 322,
    "vertical": false,
    "channel": "TED-Ed",
-   "hasQuiz": false
+   "hasQuiz": true
   },
   {
    "id": "y175",
@@ -1692,7 +1692,7 @@
    "durationSec": 62,
    "vertical": false,
    "channel": "National Geographic العربية",
-   "hasQuiz": false
+   "hasQuiz": true
   },
   {
    "id": "y176",
@@ -1703,7 +1703,7 @@
    "durationSec": 83,
    "vertical": false,
    "channel": "National Geographic العربية",
-   "hasQuiz": false
+   "hasQuiz": true
   },
   {
    "id": "y177",
@@ -1714,7 +1714,7 @@
    "durationSec": 67,
    "vertical": false,
    "channel": "National Geographic العربية",
-   "hasQuiz": false
+   "hasQuiz": true
   },
   {
    "id": "y178",
@@ -1725,7 +1725,7 @@
    "durationSec": 68,
    "vertical": false,
    "channel": "National Geographic العربية",
-   "hasQuiz": false
+   "hasQuiz": true
   },
   {
    "id": "y179",
@@ -1736,7 +1736,7 @@
    "durationSec": 81,
    "vertical": false,
    "channel": "National Geographic العربية",
-   "hasQuiz": false
+   "hasQuiz": true
   },
   {
    "id": "y180",
@@ -1747,7 +1747,7 @@
    "durationSec": 262,
    "vertical": false,
    "channel": "TED-Ed",
-   "hasQuiz": false
+   "hasQuiz": true
   },
   {
    "id": "y181",
@@ -1758,7 +1758,7 @@
    "durationSec": 322,
    "vertical": false,
    "channel": "TED-Ed",
-   "hasQuiz": false
+   "hasQuiz": true
   },
   {
    "id": "y182",
@@ -1769,7 +1769,7 @@
    "durationSec": 343,
    "vertical": false,
    "channel": "TED-Ed",
-   "hasQuiz": false
+   "hasQuiz": true
   },
   {
    "id": "y183",
@@ -1780,7 +1780,7 @@
    "durationSec": 297,
    "vertical": false,
    "channel": "TED-Ed",
-   "hasQuiz": false
+   "hasQuiz": true
   },
   {
    "id": "y184",
@@ -1791,7 +1791,7 @@
    "durationSec": 297,
    "vertical": false,
    "channel": "TED-Ed",
-   "hasQuiz": false
+   "hasQuiz": true
   },
   {
    "id": "y185",
@@ -1802,7 +1802,7 @@
    "durationSec": 275,
    "vertical": false,
    "channel": "TED-Ed",
-   "hasQuiz": false
+   "hasQuiz": true
   },
   {
    "id": "y186",
@@ -1813,7 +1813,7 @@
    "durationSec": 58,
    "vertical": false,
    "channel": "National Geographic العربية",
-   "hasQuiz": false
+   "hasQuiz": true
   },
   {
    "id": "y187",
@@ -1824,7 +1824,7 @@
    "durationSec": 65,
    "vertical": false,
    "channel": "National Geographic العربية",
-   "hasQuiz": false
+   "hasQuiz": true
   },
   {
    "id": "y188",
@@ -1835,7 +1835,7 @@
    "durationSec": 102,
    "vertical": false,
    "channel": "National Geographic العربية",
-   "hasQuiz": false
+   "hasQuiz": true
   },
   {
    "id": "y189",
@@ -1846,7 +1846,7 @@
    "durationSec": 109,
    "vertical": false,
    "channel": "National Geographic العربية",
-   "hasQuiz": false
+   "hasQuiz": true
   },
   {
    "id": "y190",
@@ -1857,7 +1857,7 @@
    "durationSec": 65,
    "vertical": false,
    "channel": "National Geographic العربية",
-   "hasQuiz": false
+   "hasQuiz": true
   }
  ]
 }
